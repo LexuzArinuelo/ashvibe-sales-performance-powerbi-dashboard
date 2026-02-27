@@ -22,20 +22,20 @@ The dataset uses a star schema, including the following tables:
 
 ## 📈 Dashboard Screenshots
 
-### 1 Dynamic Measure — Total Sales Revenue
-![Dynamic Measure Revenue](images/dynamic_measure_revenue.png)
+### 1️⃣ Dynamic Measure — Total Sales Revenue
+![Dynamic Measure Revenue](https://github.com/LexuzArinuelo/ashvibe-sales-performance-powerbi-dashboard/raw/main/images/dynamic_measure_revenue.png)
 
-### 2 Dynamic Measure with Tooltip — Total Units Sold
-![Dynamic Measure Units Sold Tooltip](images/dynamic_measure_units_sold_tooltip.png)
+### 2️⃣ Dynamic Measure with Tooltip — Total Units Sold
+![Dynamic Measure Units Sold Tooltip](https://github.com/LexuzArinuelo/ashvibe-sales-performance-powerbi-dashboard/raw/main/images/dynamic_measure_units_sold_tooltip.png)
 
-### 3 Time Analysis Dashboard
-![Time Analysis Dashboard](images/time_analysis_dashboard.png)
+### 3️⃣ Time Analysis Dashboard
+![Time Analysis Dashboard](https://github.com/LexuzArinuelo/ashvibe-sales-performance-powerbi-dashboard/raw/main/images/time_analysis_dashboard.png)
 
-### 4 Details Tab (Tabular Data)
-![Details Dashboard](images/details_dashboard.png)
+### 4️⃣ Details Tab (Tabular Data)
+![Details Dashboard](https://github.com/LexuzArinuelo/ashvibe-sales-performance-powerbi-dashboard/raw/main/images/details_dashboard.png)
 
-### 5 Data Model — Star Schema
-![Star Schema Data Model](images/star_schema_data_model.png)
+### 5️⃣ Data Model — Star Schema
+![Star Schema Data Model](https://github.com/LexuzArinuelo/ashvibe-sales-performance-powerbi-dashboard/raw/main/images/star_schema_data_model.png)
 
 ## 🚀 Author
 Lexuz Arinuelo
